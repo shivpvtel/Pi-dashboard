@@ -1,6 +1,19 @@
-.venv/
+# python
 __pycache__/
 *.pyc
+.venv/
+env/
+
+# mac
 .DS_Store
-*.swp
-*.swo
+
+# vscode
+.vscode/
+
+# logs
+*.log
+
+# secrets
+.env
+config.json
+
